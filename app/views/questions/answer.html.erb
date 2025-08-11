@@ -1,0 +1,11 @@
+<div class="container col-6 my-5 bg-light p-3 border border-secondary-subtle rounded-3 d-flex flex-column align-items-center">
+<h1>Question du coach</h1>
+<p>Votre question : <%= params[:questions] %></p>
+
+<h2>Réponse du coach</h2>
+<p><%= @answer %></p>
+
+  <div class="btn btn-outline-primary w-100">
+    <%= link_to "Retour", "/ask" %>
+  </div>
+</div>
